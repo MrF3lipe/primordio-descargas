@@ -1,5 +1,7 @@
 # Primordio · descargas
 
+> **Aviso:** las descargas de Primordio se mudaron a [MrF3lipe/app-updates](https://github.com/MrF3lipe/app-updates). Versión actual: [Primordio 1.0.1](https://github.com/MrF3lipe/app-updates/releases/tag/primordio-v1.0.1).
+
 Simulador de evolución: criaturas que nacen, comen, se persiguen, mutan y forman especies con nombres ridículos.
 Tú eres el Jardinero: diseña tu especie en el Laboratorio, supera desafíos, juega con poderes divinos… en 2D o 3D.
 
